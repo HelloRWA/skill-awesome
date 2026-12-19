@@ -10,6 +10,7 @@ folder under [`skills/`](skills) with a required `SKILL.md` (YAML frontmatter
 | Skill | What it does |
 |---|---|
 | [`macos-finder-open-with`](skills/macos-finder-open-with) | Add/remove apps in the macOS Finder right-click menu (including blank-area "open current folder") and bind a global editor hotkey, via OpenInTerminal's App Group configuration. Includes a deterministic Python config script and the signing/Quick-Action internals needed for troubleshooting. |
+| [`exercise-break`](skills/exercise-break) | macOS 久坐锻炼提醒：每 30 分钟显示 2 分钟全屏倒计时，检测到会议、微信语音、麦克风、摄像头、直播或录屏软件时自动顺延，支持暂停、恢复、预览和卸载。 |
 
 ## Layout
 
