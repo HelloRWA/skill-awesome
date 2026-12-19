@@ -1,0 +1,3 @@
+interface:
+  display_name: "锻炼提醒"
+  short_description: "每 30 分钟、会议自动让位的 2 分钟全屏锻炼倒计时"
